@@ -1,6 +1,9 @@
 ---
 title: Activities
 ---
+### Winter 2026
+- I am now [***Certified Data Science Associate***](https://paulpseudoman.github.io/DatScAssCert.pdf) by **Indian Council for Technical Research and Development**.
+
 ### Summer 2026
 - I was one of the counselors of the **LIMIT Offline Camp**. I also conducted an exploratory session, where I discussed about ***CLT***, ***Erdős–Kac Theorem*** and ***Information Theory***. The full notes can be found [here](https://paulpseudoman.github.io/LIMIT.pdf).
 

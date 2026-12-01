@@ -1,6 +1,9 @@
 ---
 title: Projects
 ---
+### Winter 2027
+- I have worked in a project titled [***A Statistical Analysis of Three Player Auction Bridge***](https://arxiv.org/pdf/2609.26265). This is a joint work with **Sourish Sarkar (ISI Kolkata)**
+
 ### Summer 2026
 - I have been selected as one of the research interns at **IISER Bhopal**. I am doing my research internship under **Dr. Somnath Pradhan**. The topic I was working on is [***Convex Optimization And Its Connections To Markov Decision Processes***](https://paulpseudoman.github.io/ReportAritrabha.pdf).
 
