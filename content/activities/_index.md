@@ -1,7 +1,7 @@
 ---
 title: Activities
 ---
-### Winter 2026
+### Fall 2026
 - I am now [***Certified Data Science Associate***](https://paulpseudoman.github.io/DatScAssCert.pdf) by **Indian Council for Technical Research and Development**.
 
 ### Summer 2026

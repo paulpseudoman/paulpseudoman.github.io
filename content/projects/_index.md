@@ -1,7 +1,7 @@
 ---
 title: Projects
 ---
-### Winter 2027
+### Fall 2027
 - I have worked in a project titled [***A Statistical Analysis of Three Player Auction Bridge***](https://arxiv.org/pdf/2609.26265). This is a joint work with **Sourish Sarkar (ISI Kolkata)**
 
 ### Summer 2026
