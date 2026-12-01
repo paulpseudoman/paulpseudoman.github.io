@@ -4,6 +4,8 @@ title: Activities
 ### Fall 2026
 - I am now [***Certified Data Science Associate***](https://paulpseudoman.github.io/DatScAssCert.pdf) by **Indian Council for Technical Research and Development**.
 
+- I presented a talk in **Math Club, ISI Kolkata**, titled [***From Random Walks to Heat Kernels: An Introduction to Markov Chains***](https://www.youtube.com/watch?v=X7CVbTMtClU). The notes are available [here](https://paulpseudoman.github.io/CTMC.pdf).
+
 ### Summer 2026
 - I was one of the counselors of the **LIMIT Offline Camp**. I also conducted an exploratory session, where I discussed about ***CLT***, ***Erdős–Kac Theorem*** and ***Information Theory***. The full notes can be found [here](https://paulpseudoman.github.io/LIMIT.pdf).
 
